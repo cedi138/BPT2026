@@ -1,5 +1,5 @@
 {
- "stand": 1798477098091,
+ "stand": 1798477929828,
  "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2025",
  "tische": 3,
  "start": "19:20",
@@ -83,47 +83,6 @@
     {
      "id": "t8",
      "name": "8",
-     "members": [
-      "M1",
-      "M2",
-      "M3"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "C",
-   "teams": [
-    {
-     "id": "t9",
-     "name": "9",
-     "members": [
-      "M1",
-      "M2",
-      "M3"
-     ]
-    },
-    {
-     "id": "t10",
-     "name": "10",
-     "members": [
-      "M1",
-      "M2",
-      "M3"
-     ]
-    },
-    {
-     "id": "t11",
-     "name": "11",
-     "members": [
-      "M1",
-      "M2",
-      "M3"
-     ]
-    },
-    {
-     "id": "t12",
-     "name": "12",
      "members": [
       "M1",
       "M2",
