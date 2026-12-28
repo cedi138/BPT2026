@@ -1,0 +1,264 @@
+{
+ "stand": 0,
+ "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2025",
+ "tische": 3,
+ "start": "19:20",
+ "dauer": 15,
+ "pause": 15,
+ "zeiten": "19:20, 19:35, 19:45, 19:55, 20:10, 20:20, 20:50, 21:05, 21:25, 21:35, 21:55",
+ "qualifikanten": 8,
+ "platzierung": "kurz",
+ "gruppen": [
+  {
+   "name": "A",
+   "teams": [
+    {
+     "id": "t1",
+     "name": "1",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t2",
+     "name": "2",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t3",
+     "name": "3",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t4",
+     "name": "4",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "B",
+   "teams": [
+    {
+     "id": "t5",
+     "name": "5",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t6",
+     "name": "6",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t7",
+     "name": "7",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t8",
+     "name": "8",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "C",
+   "teams": [
+    {
+     "id": "t9",
+     "name": "9",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t10",
+     "name": "10",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t11",
+     "name": "11",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "id": "t12",
+     "name": "12",
+     "members": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    }
+   ]
+  }
+ ],
+ "ergebnisse": {
+  "G-t1-t2": {
+   "score": "4:6",
+   "teams": [
+    "t1",
+    "t2"
+   ]
+  },
+  "G-t5-t6": {
+   "score": "5:6",
+   "teams": [
+    "t5",
+    "t6"
+   ]
+  },
+  "G-t9-t10": {
+   "score": "6:3",
+   "teams": [
+    "t9",
+    "t10"
+   ]
+  },
+  "G-t3-t4": {
+   "score": "5:5",
+   "teams": [
+    "t3",
+    "t4"
+   ]
+  },
+  "G-t7-t8": {
+   "score": "5:4",
+   "teams": [
+    "t7",
+    "t8"
+   ]
+  },
+  "G-t11-t12": {
+   "score": "6:1",
+   "teams": [
+    "t11",
+    "t12"
+   ]
+  },
+  "G-t1-t3": {
+   "score": "6:5",
+   "teams": [
+    "t1",
+    "t3"
+   ]
+  },
+  "G-t5-t7": {
+   "score": "7:6",
+   "teams": [
+    "t5",
+    "t7"
+   ]
+  },
+  "G-t9-t11": {
+   "score": "4:4",
+   "teams": [
+    "t9",
+    "t11"
+   ]
+  },
+  "G-t2-t4": {
+   "score": "5:6",
+   "teams": [
+    "t2",
+    "t4"
+   ]
+  },
+  "G-t6-t8": {
+   "score": "4:2",
+   "teams": [
+    "t6",
+    "t8"
+   ]
+  },
+  "G-t10-t12": {
+   "score": "6:2",
+   "teams": [
+    "t10",
+    "t12"
+   ]
+  },
+  "G-t1-t4": {
+   "score": "4:6",
+   "teams": [
+    "t1",
+    "t4"
+   ]
+  },
+  "G-t5-t8": {
+   "score": "5:4",
+   "teams": [
+    "t5",
+    "t8"
+   ]
+  },
+  "G-t9-t12": {
+   "score": "6:2",
+   "teams": [
+    "t9",
+    "t12"
+   ]
+  },
+  "G-t2-t3": {
+   "score": "4:6",
+   "teams": [
+    "t2",
+    "t3"
+   ]
+  },
+  "G-t6-t7": {
+   "score": "6:2",
+   "teams": [
+    "t6",
+    "t7"
+   ]
+  },
+  "G-t10-t11": {
+   "score": "5:6",
+   "teams": [
+    "t10",
+    "t11"
+   ]
+  }
+ }
+}

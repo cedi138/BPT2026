@@ -1,0 +1,12 @@
+/* Ergänzungen; das ursprüngliche style.css bleibt unverändert */
+.scroll { overflow-x: auto; }
+.gruppe-header td { font-weight: bold; }
+.admin { max-width: 800px; margin: auto; }
+.admin section { background: var(--card-bg); border-radius: var(--card-radius); box-shadow: var(--card-shadow); padding: 15px; margin-bottom: 20px; }
+.admin h2 { margin-top: 0; }
+.admin label { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #e0e0e0; }
+.admin input, .admin select { font: inherit; padding: 6px; border: 1px solid #ccc; border-radius: 4px; }
+.admin button { font: inherit; margin: 8px 8px 0 0; padding: 8px 12px; border: 0; border-radius: 4px; background: var(--tertiary-color); color: #fff; cursor: pointer; }
+.admin button:disabled { opacity: .5; cursor: default; }
+.admin fieldset { border: 1px solid #ccc; border-radius: var(--card-radius); margin-bottom: 12px; }
+.admin .zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
