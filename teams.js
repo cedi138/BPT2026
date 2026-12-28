@@ -1,24 +1,24 @@
 // TEAMS + SPIELER
 const teams = {
   A: [
-    { name: "K&K attac", members: ["Klusi", "Karin"] },
-    { name: "Team Pornobalken", members: ["Cedric", "Karo", "Finn"] },
-    { name: "Manni's Boys", members: ["Ole", "Christoph", "Stefan"] },
-    { name: "Die Goldbiere", members: ["Jonte", "Maja"] }
+    { name: "1", members: ["M1", "M2", "M3"] },
+    { name: "2", members: ["M1", "M2", "M3"] },
+    { name: "3", members: ["M1", "M2", "M3"] },
+    { name: "4", members: ["M1", "M2", "M3"] }
   ],
 
   B: [
-    { name: "Lisa's Receivers", members: ["Finno", "Lisa", "Hebbel"] },
-    { name: "Scharenbusch Schlampen", members: ["Windy", "Kati", "Leonie"] },
-    { name: "Blondes Gift", members: ["Janek", "Nele", "Joe"] },
-    { name: "Schamin", members: ["Marie", "Schahrsad"] }
+    { name: "5", members: ["M1", "M2", "M3"] },
+    { name: "6", members: ["M1", "M2", "M3"] },
+    { name: "7", members: ["M1", "M2", "M3"] },
+    { name: "8", members: ["M1", "M2", "M3"] }
   ],
 
   C: [
-    { name: "Dewid und Goliath", members: ["Sascha", "Dewid"] },
-    { name: "Kimo go!", members: ["Monni", "Kirsten"] },
-    { name: "Rain da!", members: ["Rainer", "Lotta", "Anton"] },
-    { name: "Hexen vom Bierberg", members: ["Lena", "Tina"] }
+    { name: "9", members: ["M1", "M2", "M3"] },
+    { name: "10", members: ["M1", "M2", "M3"] },
+    { name: "11", members: ["M1", "M2", "M3"] },
+    { name: "12", members: ["M1", "M2", "M3"] }
   ]
 };
 
