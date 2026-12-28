@@ -119,17 +119,33 @@ export function berechne(d) {
     for (let i = 0; i + 1 < teams.length; i += 2) spiel(teams[i], teams[i + 1], runde, `SP${platz + i}`, platz + i);
   };
 
+  // tauscht in der ersten K.O.-Runde Gegner, die aus derselben Gruppe kommen
+  const gruppeVon = Object.fromEntries(d.gruppen.flatMap(g => g.teams.map(t => [t.id, g.name])));
+  const gleich = (x, y) => x?.team && y?.team && gruppeVon[x.team] === gruppeVon[y.team];
+  const trennen = liste => {
+    const l = [...liste];
+    for (let i = 0; i + 1 < l.length; i += 2) {
+      if (!gleich(l[i], l[i + 1])) continue;
+      // zuerst mit Paarungen ähnlicher Setzung tauschen, bevorzugt den schwächeren Gegner
+      const andere = l.map((_, j) => j).filter(j => (j ^ i) > 1 && l[j] && l[j ^ 1])
+        .sort((a, b) => (b % 2) - (a % 2) || Math.abs(a - i) - Math.abs(b - i));
+      const j = andere.find(j => !gleich(l[i], l[j]) && !gleich(l[j ^ 1], l[i + 1]));
+      if (j !== undefined) [l[i + 1], l[j]] = [l[j], l[i + 1]];
+    }
+    return l;
+  };
+
   if (k >= 2) {
     let groesse = 2;
     while (groesse < k) groesse *= 2;
     const q = setz(0, k);
-    baum(setzliste(groesse).map(s => q[s - 1] || null), 1, 1);
+    baum(trennen(setzliste(groesse).map(s => q[s - 1] || null)), 1, 1);
     const rest = setz(k, anzahl);
-    if (d.platzierung === "kurz") paarweise(rest, k + 1, 2);
+    if (d.platzierung === "kurz") paarweise(trennen(rest), k + 1, 2);
     else if (d.platzierung === "alle" && rest.length > 1) {
       let g = 2;
       while (g < rest.length) g *= 2;
-      baum(setzliste(g).map(s => rest[s - 1] || null), k + 1, 1);
+      baum(trennen(setzliste(g).map(s => rest[s - 1] || null)), k + 1, 1);
     }
   }
 
