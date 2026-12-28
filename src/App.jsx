@@ -43,7 +43,7 @@ export default function App() {
   return (
     <>
       <div className="sidebar">
-        {SEITEN.map(([p, n]) => <a key={p} href={`#/${p}`} className={seite === p ? "active" : ""}>{n}</a>)}
+        {SEITEN.filter(([p]) => p !== "admin" || localStorage.getItem("bpt-token")).map(([p, n]) => <a key={p} href={`#/${p}`} className={seite === p ? "active" : ""}>{n}</a>)}
       </div>
       <div className="content">
         {Seite === Regeln ? <Regeln /> : daten ? <Seite daten={daten} plan={plan} speichern={speichern} /> : <p>{fehler || "Lade …"}</p>}
