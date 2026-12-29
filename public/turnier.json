@@ -1,5 +1,5 @@
 {
- "stand": 1798559880557,
+ "stand": 1798560016966,
  "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2025",
  "tische": 3,
  "start": "19:20",
@@ -17,8 +17,7 @@
      "name": "1",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -26,8 +25,7 @@
      "name": "2",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -35,8 +33,7 @@
      "name": "3",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -44,8 +41,7 @@
      "name": "4",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     }
    ]
@@ -58,8 +54,7 @@
      "name": "5",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -67,8 +62,7 @@
      "name": "6",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -76,8 +70,7 @@
      "name": "7",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -85,8 +78,7 @@
      "name": "8",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     }
    ]
@@ -99,8 +91,7 @@
      "name": "9",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -108,8 +99,7 @@
      "name": "10",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -117,8 +107,7 @@
      "name": "11",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
     },
     {
@@ -126,9 +115,33 @@
      "name": "12",
      "members": [
       "M1",
-      "M2",
-      "M3"
+      "M2"
      ]
+    }
+   ]
+  },
+  {
+   "name": "D",
+   "teams": [
+    {
+     "id": "tlvsidx",
+     "name": "13",
+     "members": []
+    },
+    {
+     "id": "tge8obg",
+     "name": "14",
+     "members": []
+    },
+    {
+     "id": "tlwiys3",
+     "name": "15",
+     "members": []
+    },
+    {
+     "id": "tezr4mh",
+     "name": "16",
+     "members": []
     }
    ]
   }
