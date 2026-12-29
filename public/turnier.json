@@ -1,5 +1,5 @@
 {
- "stand": 1798560072253,
+ "stand": 1798562895711,
  "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2025",
  "tische": 3,
  "start": "18:30",
@@ -16,32 +16,35 @@
      "id": "t1",
      "name": "1",
      "members": [
-      "M1",
-      "M2"
+      "Lena",
+      "Dewid",
+      "Ole"
      ]
     },
     {
      "id": "t2",
      "name": "2",
      "members": [
-      "M1",
-      "M2"
+      "Joe",
+      "Klusi",
+      "Elin"
      ]
     },
     {
      "id": "t3",
      "name": "3",
      "members": [
-      "M1",
-      "M2"
+      "Lotta",
+      "Hebbel",
+      "Special Guest 1"
      ]
     },
     {
      "id": "t4",
      "name": "4",
      "members": [
-      "M1",
-      "M2"
+      "Cedric",
+      "Schahrsad"
      ]
     }
    ]
@@ -53,32 +56,34 @@
      "id": "t5",
      "name": "5",
      "members": [
-      "M1",
-      "M2"
+      "Finno",
+      "Tina"
      ]
     },
     {
      "id": "t6",
      "name": "6",
      "members": [
-      "M1",
-      "M2"
+      "Finn",
+      "Christoph",
+      "Kirsten"
      ]
     },
     {
      "id": "t7",
      "name": "7",
      "members": [
-      "M1",
-      "M2"
+      "Kati",
+      "Anton",
+      "Lisa"
      ]
     },
     {
      "id": "t8",
      "name": "8",
      "members": [
-      "M1",
-      "M2"
+      "Janek",
+      "Special Guest 2"
      ]
     }
    ]
@@ -90,58 +95,35 @@
      "id": "t8eu5oe",
      "name": "9",
      "members": [
-      "M1",
-      "M2"
+      "Moni",
+      "Karin",
+      "Stefan"
      ]
     },
     {
      "id": "tzhwbsm",
      "name": "10",
      "members": [
-      "M1",
-      "M2"
+      "Maja",
+      "Rainer",
+      "Dagmar"
      ]
     },
     {
      "id": "towm5e7",
      "name": "11",
      "members": [
-      "M1",
-      "M2"
+      "Nele",
+      "Sascha"
      ]
     },
     {
      "id": "txc936g",
      "name": "12",
      "members": [
-      "M1",
-      "M2"
+      "Windy",
+      "Mac"
      ]
-    }
-   ]
-  },
-  {
-   "name": "D",
-   "teams": [
-    {
-     "id": "tlvsidx",
-     "name": "13",
-     "members": []
-    },
-    {
-     "id": "tge8obg",
-     "name": "14",
-     "members": []
-    },
-    {
-     "id": "tlwiys3",
-     "name": "15",
-     "members": []
-    },
-    {
-     "id": "tezr4mh",
-     "name": "16",
-     "members": []
     }
    ]
   }
