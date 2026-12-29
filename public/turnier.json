@@ -1,5 +1,5 @@
 {
- "stand": 1798566530435,
+ "stand": 1798566697104,
  "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2026",
  "tische": 3,
  "start": "19:00",
@@ -32,7 +32,7 @@
     },
     {
      "id": "t3",
-     "name": "3",
+     "name": "Happy Beersday",
      "members": [
       "Lotta",
       "Hebbel",
@@ -54,7 +54,7 @@
    "teams": [
     {
      "id": "t5",
-     "name": "5",
+     "name": "Willma Bier",
      "members": [
       "Finno",
       "Tina",
@@ -63,7 +63,7 @@
     },
     {
      "id": "t6",
-     "name": "6",
+     "name": "Fi.c.k.",
      "members": [
       "Finn",
       "Christoph",
@@ -81,10 +81,10 @@
     },
     {
      "id": "t8",
-     "name": "8",
+     "name": "Die Geilen",
      "members": [
       "Janek",
-      "Mala"
+      "Marla"
      ]
     }
    ]
@@ -94,7 +94,7 @@
    "teams": [
     {
      "id": "t8eu5oe",
-     "name": "9",
+     "name": "Old Stars",
      "members": [
       "Moni",
       "Karin",
@@ -103,7 +103,7 @@
     },
     {
      "id": "tzhwbsm",
-     "name": "10",
+     "name": "Die schockenden Locken",
      "members": [
       "Maja",
       "Rainer",
