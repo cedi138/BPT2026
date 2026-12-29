@@ -1,5 +1,5 @@
 {
- "stand": 1798569304556,
+ "stand": 1798569805077,
  "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2026",
  "tische": 3,
  "start": "19:00",
@@ -191,6 +191,13 @@
    "teams": [
     "t5",
     "t7"
+   ]
+  },
+  "G-t8-t6": {
+   "score": "3:6",
+   "teams": [
+    "t8",
+    "t6"
    ]
   }
  }
