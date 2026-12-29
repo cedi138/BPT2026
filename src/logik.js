@@ -1,4 +1,4 @@
-export const FARBEN = ["#FFCDD2","#8B4513","#E1BEE7","#FFD700","#C8E6C9","#F8BBD0","#FAF0BE","#B2DFDB","#C5CAE9","#DCEDC8","#F0F4C3","#FFE0B2"];
+export const FARBEN = ["#FFCDD2","#8B4513","#E1BEE7","#FFD700","#C8E6C9","#F8BBD0","#FAF0BE","#B2DFDB","#C5CAE9","#DCEDC8","#F0F4C3","#FFE0B2","#B3E5FC","#D7CCC8","#CFD8DC","#E6EE9C"];
 
 export function parse(s) {
   const m = /^\s*(\d+)\s*:\s*(\d+)\s*$/.exec(s || "");
