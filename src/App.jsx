@@ -99,7 +99,7 @@ function Start({ daten, plan }) {
           <h2 className="block-title">Infos</h2>
           <ul className="info-list">
             <li>📍 Treffpunkt: Ehemaliger Kuhstall links an der Scheune ➜</li>
-            <li>🕖 Treffen: 19 Uhr</li>
+            <li>🕖 Treffen: 18:30 Uhr</li>
             <li>📜 Regeln unter Regeln</li>
             <li>🎯 Ziel: Spaß haben 🙂</li>
           </ul>
