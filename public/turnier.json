@@ -1,6 +1,6 @@
 {
- "stand": 1798566227499,
- "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2025",
+ "stand": 1798566489219,
+ "titel": "Willkommen zum Beer-Bong-Turnier Silverster 2026",
  "tische": 3,
  "start": "18:30",
  "dauer": 15,
@@ -23,7 +23,7 @@
     },
     {
      "id": "t2",
-     "name": "2",
+     "name": "Die dunkle Nacht",
      "members": [
       "Joe",
       "Klusi",
@@ -41,7 +41,7 @@
     },
     {
      "id": "t4",
-     "name": "4",
+     "name": "Black & White",
      "members": [
       "Cedric",
       "Schahrsad"
@@ -72,7 +72,7 @@
     },
     {
      "id": "t7",
-     "name": "7",
+     "name": "Die Likatonika",
      "members": [
       "Kati",
       "Anton",
